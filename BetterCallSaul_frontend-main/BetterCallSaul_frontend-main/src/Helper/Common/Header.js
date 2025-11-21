@@ -1,0 +1,20 @@
+export const header = [
+    'Corporate Law',
+    'Criminal Law',
+    'Family Law',
+    'Property Law',
+    'Tax Law',
+    'Injury Law',
+    'Labor Law',
+    'Real Estate Law',
+    'Environmental Law',
+    'Immigration Law',
+    'Media Law',
+    'Civil Rights Law',
+    'Health Care Law',
+    'International Law',
+    'Securities Law',
+    'Construction Law',
+    'Education Law',
+    'General Law'
+];

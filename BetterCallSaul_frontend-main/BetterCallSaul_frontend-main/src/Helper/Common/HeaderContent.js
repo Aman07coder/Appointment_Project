@@ -1,0 +1,20 @@
+export const headerContent = [
+    "Focuses on business operations, mergers, acquisitions, compliance, and contracts. Involves drafting legal documents, advising businesses, and ensuring regulatory compliance.",
+    "Defends or prosecutes individuals or entities accused of crimes. Roles include criminal defense attorneys, prosecutors, and public defenders.",
+    "Deals with legal issues related to family matters, such as divorce, child custody, adoption, and domestic violence.",
+    "Protects intangible assets like inventions, trademarks, copyrights, and patents. Involves drafting patent applications, trademark registrations, and litigation.",
+    "Addresses taxation laws for individuals, businesses, and organizations, advising on compliance, handling audits, and resolving disputes.",
+    "Involves cases related to physical or emotional harm caused by negligence. Includes car accidents, medical malpractice, workplace injuries, and product liability cases.",
+    "Covers workplace-related legal issues, including drafting employment contracts, handling discrimination cases, and resolving workplace disputes.",
+    "Focuses on property-related legal matters such as transactions, zoning, title disputes, and landlord-tenant issues.",
+    "Regulates environmental protections. Legal professionals in this field advise corporations, work with government agencies, and handle litigation for environmental violations.",
+    "Helps clients with immigration processes, including visas, green cards, citizenship, asylum, and deportation cases.",
+    "Covers legal issues in entertainment, media, and sports. Involves contract negotiations, intellectual property protection, and dispute resolution.",
+    "Protects individual freedoms and addresses discrimination. Includes cases on gender discrimination, LGBTQ+ rights, racial equality, and freedom of speech.",
+    "Deals with medical industry regulations, malpractice, and patient rights. Legal professionals advise hospitals and ensure compliance with health laws.",
+    "Governs interactions between nations. Includes trade agreements, human rights cases, and resolving international disputes.",
+    "Regulates financial investments and markets. Roles include advising on stock offerings, ensuring compliance with securities regulations, and defending against violations.",
+    "Involves legal issues in construction projects, such as contract disputes, zoning issues, and workplace safety compliance.",
+    "Focuses on legal matters involving educational institutions and students. Includes cases related to student rights, special education, and teacher-student disputes.",
+    "Focuses on All other legal aspect of Law , All Rounder layers for you "
+];
